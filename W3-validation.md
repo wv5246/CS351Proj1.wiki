@@ -1,0 +1,8 @@
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/f21d7fc7-70e9-4944-b466-4b4610627af8)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/8f98c91a-b726-4e16-9e36-243e542fb66c)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/a57b8e79-98e4-4c0b-a271-c20ccfe93874)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/e19e601e-ddd6-45d4-8872-90100448e918)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/27566f52-54ed-4fe0-b078-b39289d83ebf)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/6adf0123-8ff0-49ef-b0c1-854aa19df30c)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/0b66a054-eb69-41c8-b1cc-803cd8532f88)
+![image](https://github.com/wv5246/CS351Proj1/assets/89176675/6f93db86-5bae-4d72-ae49-855b08fac59a)
