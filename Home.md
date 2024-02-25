@@ -3,8 +3,7 @@ Welcome to the CS351Proj1 wiki!
 Link to site: https://csweb01.csueastbay.edu/~wv5246/html/home.html
 
 CSS:
-3 css files were used for this project
-
+3 css files were used for this project, some minor css was inline (such ass font set in self-created template body)
 1. account.css (for account.html and createaccount.html)
 
 three main components were:
